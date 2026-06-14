@@ -1,0 +1,16 @@
+ .venv/
+venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+*.log
+*.sqlite3
+/.vscode/
+.DS_Store
+/.idea/
+/.pytest_cache/
+/.mypy_cache/
+secrets.json
+credentials.json
+/.aws/
